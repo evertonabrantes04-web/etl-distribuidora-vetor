@@ -9,9 +9,6 @@
 [![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://www.chartjs.org/)
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 [![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://render.com/)
-[![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/powershell/)
 
 Um sistema completo de **ETL (Extração, Transformação e Carga)**, enriquecimento geográfico via API de CEP e governança de dados desenvolvido em **Python e Django**. O projeto recebe a base histórica de clientes B2B da **Distribuidora Vetor** (`clientes_distribuidora_vetor.csv`), corrige inconsistências cadastrais acumuladas ao longo dos anos, documenta cada decisão em uma tabela de auditoria e exibe os resultados em um **Dashboard Executivo** com gráficos comparativos (*Antes vs. Depois*).
 
