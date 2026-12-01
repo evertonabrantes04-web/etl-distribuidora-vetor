@@ -10,9 +10,6 @@
 Sistema corporativo de **ETL (Extração, Transformação e Carga)**, enriquecimento geográfico via API de CEP e governança de dados desenvolvido em **Python e Django** para saneamento da base de clientes B2B da **Distribuidora Vetor**.
 <img width="2752" height="1536" alt="Gemini_Generated_Image_fne4cifne4cifne4" src="https://github.com/user-attachments/assets/2c19b8ca-9033-471e-896d-5e34b8b797e9" />
 
-
-Sistema corporativo de **ETL (Extração, Transformação e Carga)**, enriquecimento geográfico via API de CEP e governança de dados desenvolvido em **Python e Django** para saneamento da base de clientes B2B da **Distribuidora Vetor**.
-
 ---
 
 ## 🚀 Início Rápido (Quick Start)
